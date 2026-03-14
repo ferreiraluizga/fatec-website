@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Horário DSM - Manhã</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        
+        /* Título Principal */
+        .header-title {
+            background-color: #000;
+            color: #ff8c00; /* Laranja */
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        /* Estilo da Tabela */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            table-layout: fixed; /* Mantém as colunas com tamanhos iguais */
+        }
+
+        th, td {
+            border: 1px solid #000;
+            text-align: center;
+            padding: 8px;
+            font-size: 12px;
+        }
+
+        /* Cabeçalhos */
+        .semestre-header {
+            background-color: #e0e0e0;
+            font-weight: bold;
+        }
+
+        .dias-header {
+            background-color: #000;
+            color: #fff;
+        }
+
+        .horario-col {
+            width: 80px;
+            font-weight: bold;
+        }
+
+        /* Subtexto (Nomes dos Professores) */
+        .professor {
+            display: block;
+            color: #555;
+            font-size: 11px;
+            margin-top: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-title">
+        Desenvolvimento de Software Multiplataforma - MANHÃ
+    </div>
+
+    <table>
+        <thead>
+            <tr class="semestre-header">
+                <th colspan="7">1° Semestre</th>
+            </tr>
+            <tr class="dias-header">
+                <th class="horario-col"></th>
+                <th>Segunda-feira</th>
+                <th>Terça-feira</th>
+                <th>Quarta-feira</th>
+                <th>Quinta-feira</th>
+                <th>Sexta-feira</th>
+                <th>Sábado</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="horario-col">8:00 - 9:40</td>
+                <td>Sistemas Operacionais e Redes<span class="professor">Edson Company</span></td>
+                <td>Modelagem de Banco de Dados<span class="professor">Wellington Bastos</span></td>
+                <td>Design Digital<span class="professor">Ivo Branquinho</span></td>
+                <td>Algoritmo e Lógica<span class="professor">Sirley Ambrósio</span></td>
+                <td>Engenharia de Software I<span class="professor">Danillo Rocha</span></td>
+                <td>Desenvolvimento Web I<span class="professor">Lucas Garcia</span></td>
+            </tr>
+            <tr>
+                <td class="horario-col">9:50 - 11:30</td>
+                <td>Sistemas Operacionais e Redes<span class="professor">Edson Company</span></td>
+                <td>Modelagem de Banco de Dados<span class="professor">Wellington Bastos</span></td>
+                <td>Design Digital<span class="professor">Ivo Branquinho</span></td>
+                <td>Algoritmo e Lógica<span class="professor">Sirley Ambrósio</span></td>
+                <td>Engenharia de Software I<span class="professor">Danillo Rocha</span></td>
+                <td>Desenvolvimento Web I<span class="professor">Lucas Garcia</span></td>
+            </tr>
+        </tbody>
+    </table>
+
+    </body>
+</html>
